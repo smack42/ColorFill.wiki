@@ -16,3 +16,6 @@ here are some screenshots:
 [![screenshot of settings dialog](https://github.com/smack42/ColorFill/wiki/v0.1.1_c_settings.png)](https://github.com/smack42/ColorFill/wiki/v0.1.1_c_settings.png)
 
 [![screenshot of a 12x12 game in progress](https://github.com/smack42/ColorFill/wiki/v0.1.1_d_game12.png)](https://github.com/smack42/ColorFill/wiki/v0.1.1_d_game12.png)
+
+[![screenshot of a 24x24 solver solution being shown](https://github.com/smack42/ColorFill/wiki/v0.1.1_e_solution24.png)](https://github.com/smack42/ColorFill/wiki/v0.1.1_e_solution24.png)
+
