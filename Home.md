@@ -1,6 +1,6 @@
 ### ColorFill game and solver - yet another Flood-It / Globs clone
 
-This program is yet another implementation of the simple yet addictive game Flood-It. But it is slightly different than most other programs: its solver algorithm runs silently in the background and usually finds some very good solutions. Can you beat it?
+This program is yet another implementation of the simple yet addictive game Flood-It. But it is slightly different from most other programs: its solver algorithm runs silently in the background and usually finds some very good solutions. Can you beat it?
 
 Java SE Runtime Environment (JRE version 7 or newer) is required to run
 this program. You can download Java [here (oracle.com)](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
