@@ -11,13 +11,13 @@ Find the list of new features and other changes on the [releases page](https://g
 
 here are some screenshots:
 
-[![screenshot of a 14x14 game in progress](https://github.com/smack42/ColorFill/wiki/v0.1.1_a_game14.png)](https://github.com/smack42/ColorFill/wiki/v0.1.1_a_game14.png)
+[![screenshot of a 14x14 game in progress](https://github.com/smack42/ColorFill/wiki/v0.1.3_a_game14.png)](https://github.com/smack42/ColorFill/wiki/v0.1.3_a_game14.png)
 
-[![screenshot of a 14x14 solver solution being shown](https://github.com/smack42/ColorFill/wiki/v0.1.1_b_solution14.png)](https://github.com/smack42/ColorFill/wiki/v0.1.1_b_solution14.png)
+[![screenshot of a 14x14 solver solution being shown](https://github.com/smack42/ColorFill/wiki/v0.1.3_b_solution14.png)](https://github.com/smack42/ColorFill/wiki/v0.1.3_b_solution14.png)
 
-[![screenshot of settings dialog](https://github.com/smack42/ColorFill/wiki/v0.1.1_c_settings.png)](https://github.com/smack42/ColorFill/wiki/v0.1.1_c_settings.png)
+[![screenshot of settings dialog](https://github.com/smack42/ColorFill/wiki/v0.1.3_c_settings.png)](https://github.com/smack42/ColorFill/wiki/v0.1.3_c_settings.png)
 
-[![screenshot of a 12x12 game in progress](https://github.com/smack42/ColorFill/wiki/v0.1.1_d_game12.png)](https://github.com/smack42/ColorFill/wiki/v0.1.1_d_game12.png)
+[![screenshot of a 12x12 game in progress](https://github.com/smack42/ColorFill/wiki/v0.1.3_d_game12.png)](https://github.com/smack42/ColorFill/wiki/v0.1.3_d_game12.png)
 
-[![screenshot of a 24x24 solver solution being shown](https://github.com/smack42/ColorFill/wiki/v0.1.1_e_solution24.png)](https://github.com/smack42/ColorFill/wiki/v0.1.1_e_solution24.png)
+[![screenshot of a 24x24 solver solution being shown](https://github.com/smack42/ColorFill/wiki/v0.1.3_e_solution24.png)](https://github.com/smack42/ColorFill/wiki/v0.1.3_e_solution24.png)
 
