@@ -5,7 +5,9 @@ This program is yet another implementation of the simple yet addictive game Floo
 Java SE Runtime Environment (JRE version 6 or newer) is required to run
 this program. You can download Java [here (oracle.com)](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
-##[Download ColorFill 0.1.2 (2014-11-17)](https://github.com/smack42/ColorFill/releases/download/0.1.2/ColorFill_0.1.2.zip)
+##[Download ColorFill 0.1.3 (2014-11-28)](https://github.com/smack42/ColorFill/releases/download/0.1.3/ColorFill_0.1.3.zip)
+
+Find the list of new features and other changes on the [releases page](https://github.com/smack42/ColorFill/releases).
 
 here are some screenshots:
 
