@@ -21,4 +21,4 @@ Here are some screenshots.
 **Settings**: change size and starting position of the game; choose your color scheme
 
 [![screenshot of a 25x25 game in progress](https://github.com/smack42/ColorFill/wiki/v0.1.7_d_game25.png)](v0.1.7_d_game25.png)  
-**Your game**: now starting at the central position; use the mouse pointer to highlight the next colors
+**Your game**: now playing a larger board and starting at the central position
