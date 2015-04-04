@@ -5,7 +5,7 @@ This program is another implementation of the simple yet addictive game Flood-It
 Java SE Runtime Environment (JRE version 6 or newer) is required to run
 this program. You can download Java [here (oracle.com)](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
-###[Download ColorFill 0.1.9 (2015-04-04)](https://github.com/smack42/ColorFill/releases/download/0.1.9/ColorFill_0.1.9.zip)
+###[Download ColorFill 0.1.9 (2015-04-04)](https://github.com/smack42/ColorFill/releases/download/0.1.9_1/ColorFill_0.1.9.zip)
 
 Find the list of new features and other changes on the [releases page](https://github.com/smack42/ColorFill/releases).
 
