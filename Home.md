@@ -17,7 +17,7 @@ Here are some screenshots.
 [![screenshot of a 14x14 solver solution being shown](https://github.com/smack42/ColorFill/wiki/v0.1.8_b_solution14.png)](v0.1.8_b_solution14.png)  
 **Computed Solution**: look at the steps the computer has found
 
-[![screenshot of settings dialog](https://github.com/smack42/ColorFill/wiki/v0.1.10_c_settings.png)](v0.1.10_c_settings.png)  
+[![screenshot of settings dialog](https://github.com/smack42/ColorFill/wiki/v0.1.11_c_settings.png)](v0.1.11_c_settings.png)  
 **Settings**: change size and starting position of the game; choose your color scheme
 
 [![screenshot of a 25x25 game in progress](https://github.com/smack42/ColorFill/wiki/v0.1.8_d_game25.png)](v0.1.8_d_game25.png)  
