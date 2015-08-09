@@ -5,20 +5,20 @@ This program is another implementation of the simple yet addictive game Flood-It
 Java SE Runtime Environment (JRE version 6 or newer) is required to run
 this program. You can download Java [here (oracle.com)](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
-###[Download ColorFill 0.1.11 (2015-06-23)](https://github.com/smack42/ColorFill/releases/download/0.1.11/ColorFill_0.1.11.zip)
+###[Download ColorFill 0.1.12 (2015-08-09)](https://github.com/smack42/ColorFill/releases/download/0.1.12/ColorFill_0.1.12.zip)
 
 Find the list of new features and other changes on the [releases page](https://github.com/smack42/ColorFill/releases).
 
 Here are some screenshots.
 
-[![screenshot of a 14x14 game in progress](https://github.com/smack42/ColorFill/wiki/v0.1.8_a_game14.png)](v0.1.8_a_game14.png)  
+[![screenshot of a 14x14 game in progress](https://github.com/smack42/ColorFill/wiki/v0.1.12_a_game14.png)](v0.1.12_a_game14.png)  
 **Your Game**: click the colored buttons 1-6 to fill the area starting at the top left corner
 
-[![screenshot of a 14x14 solver solution being shown](https://github.com/smack42/ColorFill/wiki/v0.1.8_b_solution14.png)](v0.1.8_b_solution14.png)  
+[![screenshot of a 14x14 solver solution being shown](https://github.com/smack42/ColorFill/wiki/v0.1.12_b_solution14.png)](v0.1.12_b_solution14.png)  
 **Computed Solution**: look at the steps the computer has found
 
-[![screenshot of settings dialog](https://github.com/smack42/ColorFill/wiki/v0.1.11_c_settings.png)](v0.1.11_c_settings.png)  
+[![screenshot of settings dialog](https://github.com/smack42/ColorFill/wiki/v0.1.12_c_settings.png)](v0.1.12_c_settings.png)  
 **Settings**: change size and starting position of the game; choose your color scheme
 
-[![screenshot of a 25x25 game in progress](https://github.com/smack42/ColorFill/wiki/v0.1.8_d_game25.png)](v0.1.8_d_game25.png)  
-**Your game**: now playing a larger board and starting at the central position
+[![screenshot of a 25x25 game in progress](https://github.com/smack42/ColorFill/wiki/v0.1.12_d_game25.png)](v0.1.12_d_game25.png)  
+**Your game**: now playing a larger board and starting at the central position, using a hint
