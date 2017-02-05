@@ -14,8 +14,8 @@ that its integrated solver algorithms have found.
 
 The program also has a dedicated "solver mode" that uses the algorithms to
 solve two competition tasks that I've found on the internet:
-- "Programming Challenge 19" (1.000 14x14 boards; see directory pc19)
-- "Code Golf 26232" (100.000 19x19 boards; see directory codegolf26232)
+- "Programming Challenge 19" (1000 14x14 boards; see directory pc19)
+- "Code Golf 26232" (100000 19x19 boards; see directory codegolf26232)
 
 Java SE Runtime Environment (JRE version 6 or newer) is required to run
 this program. You can download Java [here (oracle.com)](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
