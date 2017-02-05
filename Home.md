@@ -1,4 +1,4 @@
-**ColorFill game and solver - yet another Flood-It / Globs clone**
+**ColorFill - yet another Flood-It clone (game and solver algorithm)**
 
 The game called Flood-It has been around for some years. There are many
 clones and variants available for desktop and mobile platforms.
