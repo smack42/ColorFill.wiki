@@ -1,11 +1,26 @@
 **ColorFill game and solver - yet another Flood-It / Globs clone**
 
-This program is another implementation of the simple yet addictive game Flood-It. But it is slightly different from most other programs: its solver algorithm runs silently in the background and usually finds some very good solutions. Can you beat it?
+The game called Flood-It has been around for some years. There are many
+clones and variants available for desktop and mobile platforms.
+
+The game board is a grid squares, colored at random in multiple colors. In each
+move the player changes the color of the "start square" (top left corner) and
+all squares of the same color that are connected to it. The objective is to
+fill the entire grid in a single color using as few moves as possible.
+
+This program, ColorFill, is yet another clone of this game. It includes an
+interactive GUI mode which lets you play the puzzles and explore the solutions
+that its integrated solver algorithms have found.
+
+The program also has a dedicated "solver mode" that uses the algorithms to
+solve two competition tasks that I've found on the internet:
+- "Programming Challenge 19" (1.000 14x14 boards; see directory pc19)
+- "Code Golf 26232" (100.000 19x19 boards; see directory codegolf26232)
 
 Java SE Runtime Environment (JRE version 6 or newer) is required to run
 this program. You can download Java [here (oracle.com)](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
 
-###[Download ColorFill 0.1.12 (2015-08-09)](https://github.com/smack42/ColorFill/releases/download/0.1.12/ColorFill_0.1.12.zip)
+###[Download ColorFill 1.0 (2017-02-05)](https://github.com/smack42/ColorFill/releases/download/1.0/ColorFill_1.0.zip)
 
 Find the list of new features and other changes on the [releases page](https://github.com/smack42/ColorFill/releases).
 
