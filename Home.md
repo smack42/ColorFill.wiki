@@ -17,10 +17,10 @@ solve two competition tasks that I've found on the internet:
 - "Programming Challenge 19" (1000 14x14 boards; see directory pc19)
 - "Code Golf 26232" (100000 19x19 boards; see directory codegolf26232)
 
-Java SE Runtime Environment (JRE version 6 or newer) is required to run
-this program. You can download Java [here (oracle.com)](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+Java SE Runtime Environment (JRE version 8 or newer) is required to run
+this program. You can download Java [here (oracle.com)](https://www.oracle.com/java/technologies/javase-downloads.html) or [here (adoptopenjdk.net)](https://adoptopenjdk.net/).
 
-### [Download ColorFill 1.2.2 (2020-01-27)](https://github.com/smack42/ColorFill/releases/download/1.2.2/ColorFill_1.2.2.zip)
+### [Download ColorFill 1.3.0 (2020-08-29)](https://github.com/smack42/ColorFill/releases/download/1.3.0/ColorFill_1.3.0.zip)
 
 Find the list of new features and other changes on the [releases page](https://github.com/smack42/ColorFill/releases).
 
