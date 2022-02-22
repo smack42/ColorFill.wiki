@@ -18,9 +18,9 @@ solve two competition tasks that I've found on the internet:
 - "Code Golf 26232" (100000 19x19 boards; see directory codegolf26232)
 
 Java SE Runtime Environment (JRE version 8 or newer) is required to run
-this program. You can download Java [here (oracle.com)](https://www.oracle.com/java/technologies/javase-downloads.html) or [here (adoptopenjdk.net)](https://adoptopenjdk.net/).
+this program. You can download Java [here (oracle.com)](https://www.oracle.com/java/technologies/downloads/) or [here (adoptium.net)](https://adoptium.net/).
 
-### [Download ColorFill 1.3.1 (2020-12-19)](https://github.com/smack42/ColorFill/releases/download/1.3.1/ColorFill_1.3.1.zip)
+### [Download ColorFill 1.3.2 (2022-02-22)](https://github.com/smack42/ColorFill/releases/download/1.3.2/ColorFill_1.3.2.zip)
 
 Find the list of new features and other changes on the [releases page](https://github.com/smack42/ColorFill/releases).
 
