@@ -20,7 +20,7 @@ solve two competition tasks that I've found on the internet:
 Java SE Runtime Environment (JRE version 8 or newer) is required to run
 this program. You can download Java [here (oracle.com)](https://www.oracle.com/java/technologies/downloads/) or [here (adoptium.net)](https://adoptium.net/).
 
-### [Download ColorFill 1.4.4 (2025-06-01)](https://github.com/smack42/ColorFill/releases/download/1.4.4/ColorFill_1.4.4.zip)
+### [Download ColorFill 1.4.5 (2025-07-10)](https://github.com/smack42/ColorFill/releases/download/1.4.5/ColorFill_1.4.5.zip)
 
 Find the list of new features and other changes on the [releases page](https://github.com/smack42/ColorFill/releases).
 
